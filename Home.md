@@ -1,7 +1,7 @@
 Welcome to the WRoom wiki!
 
 Here will be documented the information on creating your own WRoom site on the web.
-* Creating a map
+* [[Creating a map]]
 * Selecting the textures
 * Selecting background sound
 * Linking a website
