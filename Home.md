@@ -8,5 +8,9 @@ Here will be documented the information on creating your own WRoom site on the w
 * Embeding a video
 * Configuring the chat server (IIRC)
 * Animating the textures
+* Setting the title
+* Showing a YouTube video on a texture
+* Configure an image to reload itself
+* Put your WRoom online
 
 More to come!
