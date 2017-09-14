@@ -1,2 +1,5 @@
 ![WRoom Logo](http://wroom.crombz.com/logo.png)
-WRoom
+
+***
+
+WRoom, the 3D browser
