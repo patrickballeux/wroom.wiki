@@ -13,5 +13,5 @@ Here will be documented the information on creating your own WRoom site on the w
 * [[Configure an image to reload itself]]
 * [[Put your WRoom online]]
 * [[Use WRoom]]
-
+* [View homepage Map](http://wroom.crombz.com/map.wrm)
 More to come!
