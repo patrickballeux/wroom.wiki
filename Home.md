@@ -1,4 +1,4 @@
-Welcome to the WRoom wiki!
+# Welcome to the WRoom wiki!
 
 Here will be documented the information on creating your own WRoom site on the web.
 * [[Creating a map]]
